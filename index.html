@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#111827"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="FitPlan">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/icon-192.png">
+<title>FitPlan</title><link rel="stylesheet" href="styles.css"></head>
+<body><div id="app">
+<header><div><span class="pill">Premium offline PWA</span><h1>FitPlan</h1><p>Weight loss meals, prep, tracking, grocery and progress.</p></div><button id="install" hidden>Install</button></header>
+<section class="dash">
+ <div class="metric"><b id="mMeals">0/35</b><span>Meals</span></div>
+ <div class="metric"><b id="mWater">0/8</b><span>Water</span></div>
+ <div class="metric"><b id="mWeight">—</b><span>Weight</span></div>
+</section>
+<nav><button class="tab on" data-v="plan">Plan</button><button class="tab" data-v="track">Track</button><button class="tab" data-v="shop">Shop</button><button class="tab" data-v="recipes">Recipes</button></nav>
+<main>
+<section id="plan" class="view on"><div class="days" id="days"></div><div class="summary" id="daySummary"></div><div id="mealCards"></div></section>
+<section id="track" class="view"><h2>Progress Tracker</h2><div class="card"><h3>Today</h3><div class="water" id="water"></div></div><div class="card"><h3>Measurements</h3><label>Weight (lb)<input id="weightIn" type="number" placeholder="168"></label><label>Waist (in)<input id="waistIn" type="number" placeholder="34"></label><button id="saveMeasure">Save today</button><div id="history"></div></div></section>
+<section id="shop" class="view"><h2>Grocery List</h2><p class="muted">Sorted and saved locally.</p><div id="grocery"></div></section>
+<section id="recipes" class="view"><h2>Recipe Library</h2><input id="search" placeholder="Search meals, crock pot, salmon..." /><div id="library"></div></section>
+</main></div><script src="data.js"></script><script src="app.js"></script></body></html>
